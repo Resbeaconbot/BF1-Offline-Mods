@@ -1,0 +1,5 @@
+c58afed081ba8ba4dd79d78bc043de5cbe50470c0ff823636307245d0514315d  BF1-Uma-Soldiers-1.0.8-Skirts.fbmod
+e8865f94aadf4b1e1b586301061d82a2be64f498fba2fb66e2d6928e50db247a  BF1-Uma-Soldiers-1.0.4.fbmod
+f45e0ae5f4d04ffdbadefae025c7007698bab1269b0eee076ee41562c1d66f3c  BF1-Offline-SevenWeapons-AllMaps-0.5.0.7z
+6d1396bd71363d15c5dee054875a01d4e90e97d4b820b2d7ec4695007f5e6b6d  BF1-Offline-Zero52-BomberKiller-0.1.8.fbmod
+cd1495032eb647a2e88d1f7772f15c800b3c260a1f9c3e57038cfd9ee8cabc02  BF1-Offline-SevenWeapons-AllMaps-0.5.0.fbmod
